@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+openai
+pandas
+pydantic
+python-dotenv
+faiss-cpu
+streamlit
+sqlalchemy
+python-multipart
+numpy
