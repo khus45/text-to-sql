@@ -1,4 +1,5 @@
-# Text to SQL Assistant
+# Text to SQL Assistant ACCURACY
+
 
 A simple yet powerful application that allows you to query your CSV data using natural language. The application uses Google's Gemini AI to convert your English questions into SQL queries and fetch the relevant data.
 
